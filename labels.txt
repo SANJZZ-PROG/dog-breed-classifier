@@ -1,0 +1,10 @@
+beagle
+bulldog
+chihuahua
+dalmatian
+german_shepherd
+golden_retriever
+labrador
+pug
+rottweiler
+shih_tzu
